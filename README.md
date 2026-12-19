@@ -42,7 +42,7 @@ python3 -m http.server 8000
 
 ## 公開（GitHub Pages）
 
-公開URL：https://kamiena.github.io/Traps/
+公開URL：https://traps.kamiena.com/
 
 `main` ブランチの内容がそのまま公開されます（Settings → Pages で「Deploy from a branch」・`main`・`/ (root)` を選択）。
 `main` に push すると、数分で公開サイトに反映されます。

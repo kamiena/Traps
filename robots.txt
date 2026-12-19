@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://traps.kamiena.com/sitemap.xml
